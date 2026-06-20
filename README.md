@@ -8,5 +8,5 @@
 <p style="text-align:center;">单个账号可在多个设备上同时使用，无缝切换。</p>
 <b style="text-align:center;">全天候技术支持</b>
 <p style="text-align:center;">7×18小时在线支持，快速响应技术问题。</p>
-<a style="text-align:center;" href="https://quickqn.org"><h2>立即下载</h2></a>
+<a style="text-align:center;" href="https://quickqn.org">立即下载</a>
 <img style="text-align:center;" width="775" height="736" alt="image" src="https://github.com/user-attachments/assets/88394e8f-34d1-41c0-bb2b-636c256c2157" />
